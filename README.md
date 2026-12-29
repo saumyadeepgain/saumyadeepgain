@@ -24,3 +24,25 @@ Both tools run in the browser. Try the simulated examples or import your own CSV
 | [Retrieval evaluation](https://github.com/saumyadeepgain/agentic-rag-eval-pipeline) | Did search retrieve the evidence needed for an answer? | BM25, recall, ranking metrics |
 
 **Interactive Python demos** · [Roadmap optimizer](https://roadmap-sgain.onrender.com/) · [Checkout and retention](https://funnel-sgain.onrender.com/) · [Experiment simulator](https://experiments-sgain.onrender.com/)
+
+## Technical review branches · 30 December 2026
+
+These are additive, reproducible **review branches**, separate from the live demos above. The original main branches are unchanged. The examples are synthetic except where the historical saved-output replay is explicitly identified. They do not claim customer impact, causal lift, production deployment or verified business value.
+
+| Project | What was implemented and checked | Evidence boundary |
+| --- | --- | --- |
+| [Building demand](https://github.com/saumyadeepgain/building-energy-forecasting/tree/portfolio/refinement-2026-12-30) | Historical saved-output replay: 64,091 holdout rows across 40 series; MAE 1.6045 → 0.9059 native units. | No raw-data retraining or savings claim. |
+| [Retrieval evaluation](https://github.com/saumyadeepgain/agentic-rag-eval-pipeline/tree/portfolio/refinement-2026-12-30) | 30 queries, 89 documents; common representation BM25 Recall@5 77.1%, with alternative retrieval comparisons. | Retrieval evidence, not generated-answer quality. [CI](https://github.com/saumyadeepgain/agentic-rag-eval-pipeline/actions/runs/52611291034) |
+| [Checkout funnel](https://github.com/saumyadeepgain/funnel-retention-analysis/tree/portfolio/refinement-2026-12-30) | Strict ordered, same-session funnel with mature windows; 18 synthetic tests. | Not incremental conversion lift. |
+| [Experiment analysis](https://github.com/saumyadeepgain/ab-test-statistical-analysis-simulator/tree/portfolio/refinement-2026-12-30) | Fixed-horizon decision tab with exact allocation checks, simultaneous bounds and adverse guardrails; 37 tests. | Synthetic example; candidate for human review only. |
+| [Release planning](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/portfolio/refinement-2026-12-30) | Exact constraint/scenario planner; 120 generated independent-oracle cases. Illustrative high guard: 91 points / 24.8 high-estimate weeks. | Planning estimates, not actual delivery. |
+| [Retail segmentation](https://github.com/saumyadeepgain/rfm-customer-segmentation/tree/portfolio/refinement-2026-12-30) | Cutoff-safe baseline fit, mature new-invoice repeat and frozen-model transitions; 14 tests. | Synthetic time audit; original UCI metrics unchanged. |
+| [Pronunciation-score evaluation](https://github.com/saumyadeepgain/accent-detection-gop/tree/portfolio/refinement-2026-12-30) | Speaker-disjoint split audit, failure accounting and paired-rating coverage; 11 new synthetic tests. | No real speech or identity inference; [CI](https://github.com/saumyadeepgain/accent-detection-gop/actions/runs/52638460035). |
+
+### Review the newer offline companions
+
+- [Release review HTML](https://github.com/saumyadeepgain/feature-prioritization-engine/blob/portfolio/refinement-2026-12-30/web/release-review.html): download and open the generated scenario report locally.
+- [Temporal RFM HTML](https://github.com/saumyadeepgain/rfm-customer-segmentation/blob/portfolio/refinement-2026-12-30/qa/example_output/rfm_time_audit.html): local aggregate diagnostic report.
+- [Fixed-horizon experiment review](https://github.com/saumyadeepgain/ab-test-statistical-analysis-simulator/tree/portfolio/refinement-2026-12-30/experiment_review): run the optional tenth Streamlit tab from the review branch.
+
+For each project, see its branch README for exact reproduction steps, fixture provenance, tests and limitations.
