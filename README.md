@@ -4,6 +4,21 @@ I study architecture at IIT Kharagpur and build tools for product and building a
 
 [Portfolio](https://saumyadeep-gain.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/saumyadeep-gain/) · [All projects](https://saumyadeep-gain.onrender.com/#work)
 
+## Recent projects
+
+**[OfferLab · Campaign decisions](https://github.com/saumyadeepgain/rfm-customer-segmentation/tree/859926445aa96f8a2aebadbad81985ea6df9408a/offerlab)**  
+Does choosing an email for each customer group beat sending everyone the same campaign? I used half of a 64,000-customer randomized experiment to learn a targeting rule and the other half to evaluate it. The simpler email led on estimated contribution, but the direct comparison was inconclusive. Change the contact cost and inspect the decision.
+
+**[Project Studio · Six offline demos](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/4045b08931a6c04962f2628570ccca02ed7f5374/studio)**  
+Start with Sitefold to see how changing an architectural drawing can reopen a delivery approval. Try Hisaab to settle a shared expense, or use DeliveryIQ to decide which orders deserve a manual review. The same file includes checkout experiments, electricity forecasts and search evaluation.
+
+| Study | What I checked | What I learned |
+| --- | --- | --- |
+| [Demand across 40 buildings](https://github.com/saumyadeepgain/building-energy-forecasting/tree/7937ed45461322415bf7757d42d1de03b2bf57ba#monitoring-hourly-demand-across-40-real-buildings) | Compared one-hour forecasts over 64,091 matched observations | The previous hour still won at two meters. |
+| [Retrieval audit](https://github.com/saumyadeepgain/agentic-rag-eval-pipeline/tree/00dfbf95c9d4c0bfbb9fe8700d50d77d27f62021#which-questions-lose-evidence) | Traced missing documents for 30 questions across three domains | All five complete misses at rank five for word TF-IDF came from legal questions. |
+
+The two HTML projects run locally after download. The case studies use historical or simulated data and include reproducible checks.
+
 ## Two tools to try
 
 **[Cartscope](https://saumyadeep-gain.onrender.com/cartscope.html)** · Select **Mobile** to see where shoppers leave checkout. Estimate the traffic needed for an A/B test, then turn the proposal into a roadmap item and export a decision brief. [Store walkthrough](https://github.com/saumyadeepgain/feature-prioritization-engine/blob/main/CARTSCOPE.md)
