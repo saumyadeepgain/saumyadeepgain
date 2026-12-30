@@ -1,26 +1,49 @@
 # Saumyadeep Gain
 
-I study architecture at IIT Kharagpur and build tools for product and building analytics. I’m interested in how people move through spaces and digital products, where they get stuck, and how to measure whether a design change helps.
+**Architecture student at IIT Kharagpur · Product & building analytics**
 
-[Portfolio](https://saumyadeep-gain.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/saumyadeep-gain/) · [All projects](https://saumyadeep-gain.onrender.com/#work)
+I build tools that turn user behaviour, design constraints and data into explainable decisions. My work spans product experimentation, operational analytics and climate-responsive building research.
 
-## Two tools to try
+[Live portfolio](https://saumyadeep-gain.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/saumyadeep-gain/) · [All projects](https://saumyadeep-gain.onrender.com/#work)
 
-**[Cartscope](https://saumyadeep-gain.onrender.com/cartscope.html)** · Select **Mobile** to see where shoppers leave checkout. Estimate the traffic needed for an A/B test, then turn the proposal into a roadmap item and export a decision brief. [Store walkthrough](https://github.com/saumyadeepgain/feature-prioritization-engine/blob/main/CARTSCOPE.md)
+## Try the interactive demos
 
-**[Meterdesk](https://meterdesk-sgain.onrender.com/)** · Compare three ways to forecast a building’s next hour of electricity demand. Change the forecast method to see which hours it misses most, then export those readings for investigation. [Forecasting study](https://github.com/saumyadeepgain/building-energy-forecasting)
-
-Both tools run in the browser. Try the simulated examples or import your own CSV. Your readings and store counts stay in the current tab.
-
-## Selected work
-
-| Project | Question | Approach |
+| Demo | What you can do | Evidence |
 | --- | --- | --- |
-| [Release planning](https://github.com/saumyadeepgain/feature-prioritization-engine) | Which features fit in 25 person-weeks? | RICE, WSJF, knapsack optimization |
-| [Building demand](https://github.com/saumyadeepgain/building-energy-forecasting) | Can trained models beat yesterday’s same-hour reading? | Time-series backtesting, gradient boosting |
-| [Checkout funnel](https://github.com/saumyadeepgain/funnel-retention-analysis) | Where does mobile conversion fall behind desktop? | DuckDB, event data, cohort analysis |
-| [A/B experiments](https://github.com/saumyadeepgain/ab-test-statistical-analysis-simulator) | Should a game move its first gate from level 30 to 40? | Power, allocation checks, confidence intervals |
-| [Retail segmentation](https://github.com/saumyadeepgain/rfm-customer-segmentation) | Which customers should enter a reminder experiment? | UCI Online Retail, RFM, K-means |
-| [Retrieval evaluation](https://github.com/saumyadeepgain/agentic-rag-eval-pipeline) | Did search retrieve the evidence needed for an answer? | BM25, recall, ranking metrics |
+| [Cartscope](https://saumyadeep-gain.onrender.com/cartscope.html) | Inspect a checkout funnel, estimate experiment traffic and prepare a roadmap item. | Simulated product workflow |
+| [Experiments](https://experiments-sgain.onrender.com/) | Explore experiment sizing, SRM, inference and fixed-horizon review. | Educational simulation; no automatic launch decision |
+| [Funnel & retention](https://funnel-sgain.onrender.com/) | Explore device segmentation, cohorts and root-cause diagnostics. | Simulated GA4 events |
+| [Roadmap optimizer](https://roadmap-sgain.onrender.com/) | Compare prioritization and capacity trade-offs. | Planning scenarios, not actual delivery guarantees |
+| [Meterdesk](https://meterdesk-sgain.onrender.com/) | Compare hourly forecasts and export the largest errors. | Simulated meter demo; data stays in the browser |
 
-**Interactive Python demos** · [Roadmap optimizer](https://roadmap-sgain.onrender.com/) · [Checkout and retention](https://funnel-sgain.onrender.com/) · [Experiment simulator](https://experiments-sgain.onrender.com/)
+Free-tier interactive services may take a moment to wake. All demonstrations are educational; do not enter confidential data.
+
+## Selected implementation and research
+
+| Repository | Implementation | Evidence boundary |
+| --- | --- | --- |
+| [Feature prioritization](https://github.com/saumyadeepgain/feature-prioritization-engine) | RICE, WSJF, constrained release planning; 120 generated oracle cases; accessible static interface. | Synthetic planning estimates |
+| [A/B experimentation](https://github.com/saumyadeepgain/ab-test-statistical-analysis-simulator) | Fixed-horizon review, uncertainty intervals, allocation checks and guardrails; 43 tests and ten-tab AppTest. | Educational synthetic examples |
+| [Funnel analytics](https://github.com/saumyadeepgain/funnel-retention-analysis) | Strict ordered event funnel, mature windows, cohort analysis; 18 synthetic checks. | Not measured incremental conversion lift |
+| [Building load forecasting](https://github.com/saumyadeepgain/building-energy-forecasting) | Historical saved-output replay across 64,091 matched hours and 40 pseudonymous meter series: 43.5% lower pooled MAE than previous-hour baseline. | Not energy savings, raw-data retraining, or 40 independently verified buildings |
+| [Retail segmentation & OfferLab](https://github.com/saumyadeepgain/rfm-customer-segmentation) | Cohort-safe RFM, repeat eligibility and grouped campaign scenario comparisons. | Synthetic temporal and historical aggregate evidence; no emails sent |
+| [Retrieval evaluation](https://github.com/saumyadeepgain/agentic-rag-eval-pipeline) | 30-query comparison, 89 associated document IDs, common-representation BM25 recall@5 of 77.1% and missing-document diagnostics. | Retrieval metrics, not generated-answer accuracy; default main pipeline uses remote APIs |
+
+### Offline evidence
+
+- [Release scenario report](https://github.com/saumyadeepgain/feature-prioritization-engine/blob/main/web/release-review.html) — constrained planning; also available from the portfolio.
+- [OfferLab](https://github.com/saumyadeepgain/rfm-customer-segmentation/blob/main/offerlab/OfferLab.html) — download and open locally to vary contact cost and inspect historical grouped scenarios.
+- [Temporal RFM diagnostics](https://github.com/saumyadeepgain/rfm-customer-segmentation/blob/main/qa/example_output/rfm_time_audit.html) — synthetic cutoff-safe analysis.
+- [Historical demand study](https://github.com/saumyadeepgain/building-energy-forecasting/blob/main/benchmark/historical_summary.html) — aggregate saved-output comparison, not an energy effectiveness claim.
+- [Fixed-horizon review](https://github.com/saumyadeepgain/ab-test-statistical-analysis-simulator/tree/main/experiment_review) — optional evidence and implementation.
+
+## Additional research code
+
+- [Pronunciation-score evaluation](https://github.com/saumyadeepgain/accent-detection-gop): synthetic speaker-disjoint and coverage checks; real speech accuracy not validated, no identity or hiring claim.
+- [MELD emotion research](https://github.com/saumyadeepgain/meld-emotion): exploratory archived metrics and coverage; no validated real-person inference.
+- [Multimodal image captioning](https://github.com/saumyadeepgain/multimodal-image-captioning): bounded synthetic CPU engineering and metric tests; trained checkpoint quality unverified.
+- [Deepfake detector](https://github.com/saumyadeepgain/deepfake-detector): scoped CPU synthetic testing and local-only model boundary; not a public inference service or authentication guarantee.
+
+## Reproducibility and limitations
+
+The repositories contain reviewed implementation and evidence. Check each README for fixture provenance, reproduction steps, tests and data or checkpoint restrictions. Implementation tests, simulated outputs and historical aggregates are distinct from production outcomes, real user adoption and externally validated model performance. Private work, unverified source material and projects pending release are intentionally not linked here.
