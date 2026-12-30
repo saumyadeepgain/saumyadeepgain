@@ -10,6 +10,8 @@ I build tools that turn user behaviour, design constraints and data into explain
 
 | Demo | What you can do | Evidence |
 | --- | --- | --- |
+| [Project Studio](https://saumyadeep-gain.onrender.com/studio.html) | Revise a drawing, triage deliveries, inspect meter forecasts, plan a checkout test, settle expenses or audit retrieval. | [Six browser demos](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studio) with prototypes, simulations and historical data |
+| [OfferLab](https://saumyadeep-gain.onrender.com/offerlab.html) | Vary send cost and margin, compare targeting rules and export a campaign brief. | Historical randomized experiment with 32,000 held-out customers |
 | [Cartscope](https://saumyadeep-gain.onrender.com/cartscope.html) | Inspect a checkout funnel, estimate experiment traffic and prepare a roadmap item. | Simulated product workflow |
 | [Experiments](https://experiments-sgain.onrender.com/) | Explore experiment sizing, SRM, inference and fixed-horizon review. | Educational simulation; no automatic launch decision |
 | [Funnel & retention](https://funnel-sgain.onrender.com/) | Explore device segmentation, cohorts and root-cause diagnostics. | Simulated GA4 events |
