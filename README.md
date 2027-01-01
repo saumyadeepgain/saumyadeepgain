@@ -4,7 +4,17 @@
 
 I build tools that turn user behaviour, design constraints and data into explainable decisions. My work spans product experimentation, operational analytics and climate-responsive building research.
 
-[Live portfolio](https://saumyadeep-gain.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/saumyadeep-gain/) · [All projects](https://saumyadeep-gain.onrender.com/#work)
+[Live portfolio](https://saumyadeep-gain.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/saumyadeep-gain/) · [All projects](https://saumyadeep-gain.onrender.com/work.html)
+
+## Featured work
+
+[**Sitefold**](https://saumyadeep-gain.onrender.com/sitefold.html) follows a revision from drawing approval to procurement and installation. Test a delay, reopen a dependent approval or invite another browser to a temporary sample room.
+
+[Architecture portfolio](https://saumyadeep-gain.onrender.com/architecture/index.html) · [DeliveryIQ calibration](https://saumyadeep-gain.onrender.com/delivery.html) · [Hisaab shared ledger](https://saumyadeep-gain.onrender.com/hisaab.html) · [Customer retention](https://saumyadeep-gain.onrender.com/retention.html) · [AccessPath route audit](https://saumyadeep-gain.onrender.com/accesspath.html)
+
+### Competition case studies
+
+[Business Wars 4.0](https://saumyadeep-gain.onrender.com/cases/bihar.html) includes a tourism model and Excel workbook. [CareSignal](https://saumyadeep-gain.onrender.com/cases/caresignal.html) is a simulated workflow for a proposed nurse pilot. [DataVerse](https://saumyadeep-gain.onrender.com/cases/dataverse.html) uses aggregate results from 3,000 competition records. [Opensoft](https://saumyadeep-gain.onrender.com/cases/opensoft.html) is a synthetic reconstruction.
 
 ## Try the interactive demos
 
@@ -41,10 +51,12 @@ Free-tier interactive services may take a moment to wake. All demonstrations are
 
 ## Additional research code
 
-- [Pronunciation-score evaluation](https://github.com/saumyadeepgain/accent-detection-gop): synthetic speaker-disjoint and coverage checks; real speech accuracy not validated, no identity or hiring claim.
+[Explore the RAG evaluation](https://saumyadeep-gain.onrender.com/models/rag.html) and [reproduction instructions](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/models) for these small, offline experiments.
+
+- [Speech experiments](https://saumyadeep-gain.onrender.com/models/speech.html) cover two accent labels with 2/8 correct on held-out speakers, plus a separate pronunciation study with 33 recordings.
 - [MELD emotion research](https://github.com/saumyadeepgain/meld-emotion): exploratory archived metrics and coverage; no validated real-person inference.
-- [Multimodal image captioning](https://github.com/saumyadeepgain/multimodal-image-captioning): bounded synthetic CPU engineering and metric tests; trained checkpoint quality unverified.
-- [Deepfake detector](https://github.com/saumyadeepgain/deepfake-detector): scoped CPU synthetic testing and local-only model boundary; not a public inference service or authentication guarantee.
+- [Image captioning](https://saumyadeep-gain.onrender.com/models/caption.html) reached BLEU-4 of 0.089 on 96 test images in a small Flickr8k study.
+- [Face image classification](https://saumyadeep-gain.onrender.com/models/vision.html) reached 0.778 ROC AUC on 128 test images. It cannot authenticate photos.
 
 ## Reproducibility and limitations
 
