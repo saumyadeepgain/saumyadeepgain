@@ -14,7 +14,7 @@ I build tools that turn user behaviour, design constraints and data into explain
 
 ### Competition case studies
 
-[Business Wars 4.0](https://saumyadeep-gain.onrender.com/cases/bihar.html) includes a tourism model and Excel workbook. [CareSignal](https://saumyadeep-gain.onrender.com/cases/caresignal.html) is a simulated workflow for a proposed nurse pilot. [DataVerse](https://saumyadeep-gain.onrender.com/cases/dataverse.html) uses aggregate results from 3,000 competition records. [Opensoft](https://saumyadeep-gain.onrender.com/cases/opensoft.html) is a synthetic reconstruction.
+[Business Wars 4.0](https://saumyadeep-gain.onrender.com/cases/bihar.html) includes a tourism model and Excel workbook. [CareSignal](https://saumyadeep-gain.onrender.com/cases/caresignal.html) is a simulated workflow for a proposed nurse pilot. [DataVerse](https://saumyadeep-gain.onrender.com/cases/dataverse.html) uses aggregate results from 3,000 competition records. [Opensoft](https://saumyadeep-gain.onrender.com/cases/opensoft.html) contrasts the team’s synthetic scoring exercise with a separate simulated forecast.
 
 ## Try the interactive demos
 
@@ -51,12 +51,14 @@ Free-tier interactive services may take a moment to wake. All demonstrations are
 
 ## Additional research code
 
-[Explore the RAG evaluation](https://saumyadeep-gain.onrender.com/models/rag.html) and [reproduction instructions](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/models) for these small, offline experiments.
+[Cartscope](https://saumyadeep-gain.onrender.com/validation.html#cart) covers 2.76 million historical events. [DeliveryIQ](https://saumyadeep-gain.onrender.com/validation.html#delivery) tests later months and monitors user-selected score files.
 
-- [Speech experiments](https://saumyadeep-gain.onrender.com/models/speech.html) cover two accent labels with 2/8 correct on held-out speakers, plus a separate pronunciation study with 33 recordings.
+[Explore the RAG evaluation](https://saumyadeep-gain.onrender.com/models/rag.html) and [reproduction instructions](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/models) for the browser-based neural reader and the offline experiments.
+
+- [Speech experiments](https://saumyadeep-gain.onrender.com/models/speech.html) include six language groups, 312 recordings and 20/72 correct test labels.
 - [MELD emotion research](https://github.com/saumyadeepgain/meld-emotion): exploratory archived metrics and coverage; no validated real-person inference.
-- [Image captioning](https://saumyadeep-gain.onrender.com/models/caption.html) reached BLEU-4 of 0.089 on 96 test images in a small Flickr8k study.
-- [Face image classification](https://saumyadeep-gain.onrender.com/models/vision.html) reached 0.778 ROC AUC on 128 test images. It cannot authenticate photos.
+- [Image captioning](https://saumyadeep-gain.onrender.com/models/caption.html) reached BLEU-4 of 0.113 and CIDEr-D of 0.332 on 96 test images after training on 832 Flickr8k images.
+- [Face image classification](https://saumyadeep-gain.onrender.com/models/vision.html) fell from 69.34% accuracy on one dataset to 48.14% on a second. The transfer test highlights a limitation.
 
 ## Reproducibility and limitations
 
