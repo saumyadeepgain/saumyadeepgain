@@ -8,7 +8,7 @@ I build tools that turn user behaviour, design constraints and data into explain
 
 ## Featured work
 
-[**Sitefold**](https://saumyadeep-gain.onrender.com/sitefold.html) follows a revision from drawing approval to procurement and installation. Test a delay, reopen a dependent approval or invite another browser to a temporary sample room.
+[**Sitefold**](https://saumyadeep-gain.onrender.com/sitefold.html) follows a revision from drawing approval to procurement and installation. Test a delay, reopen a dependent approval or invite another browser to a temporary sample room. [Try a fictional four-step drawing review](https://saumyadeep-gain.onrender.com/sitefold-review.html).
 
 [Architecture portfolio](https://saumyadeep-gain.onrender.com/architecture/index.html) · [DeliveryIQ calibration](https://saumyadeep-gain.onrender.com/delivery.html) · [Hisaab shared ledger](https://saumyadeep-gain.onrender.com/hisaab.html) · [Customer retention](https://saumyadeep-gain.onrender.com/retention.html) · [AccessPath route audit](https://saumyadeep-gain.onrender.com/accesspath.html)
 
@@ -53,12 +53,12 @@ Free-tier interactive services may take a moment to wake. All demonstrations are
 
 [Cartscope](https://saumyadeep-gain.onrender.com/validation.html#cart) covers 2.76 million historical events. [DeliveryIQ](https://saumyadeep-gain.onrender.com/validation.html#delivery) tests later months and monitors user-selected score files.
 
-[Explore the RAG evaluation](https://saumyadeep-gain.onrender.com/models/rag.html) and [reproduction instructions](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/models) for the browser-based neural reader and the offline experiments.
+[Try the neural evidence reader](https://saumyadeep-gain.onrender.com/models/rag.html) and [inspect the benchmark](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/round2). Correct evidence hits and refusals together rose from 42.17% to 60.30% on 11,873 questions.
 
-- [Speech experiments](https://saumyadeep-gain.onrender.com/models/speech.html) include six language groups, 312 recordings and 20/72 correct test labels.
+- [Speech experiments](https://saumyadeep-gain.onrender.com/models/speech.html) compare 492 archive recordings across six groups. WavLM matched 57 of 72 test labels, up from 20 with the acoustic baseline.
 - [MELD emotion research](https://github.com/saumyadeepgain/meld-emotion): exploratory archived metrics and coverage; no validated real-person inference.
 - [Image captioning](https://saumyadeep-gain.onrender.com/models/caption.html) reached BLEU-4 of 0.113 and CIDEr-D of 0.332 on 96 test images after training on 832 Flickr8k images.
-- [Face image classification](https://saumyadeep-gain.onrender.com/models/vision.html) fell from 69.34% accuracy on one dataset to 48.14% on a second. The transfer test highlights a limitation.
+- [Face image classification](https://saumyadeep-gain.onrender.com/models/vision.html) improved from 61.91% to 75.49% on held-out inpainting. Resizing and JPEG compression reduced the new score to 59.77%.
 
 ## Reproducibility and limitations
 
